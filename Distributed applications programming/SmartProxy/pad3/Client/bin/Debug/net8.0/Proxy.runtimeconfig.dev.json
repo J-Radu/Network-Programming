@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\schio\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\schio\\.nuget\\packages"
+    ]
+  }
+}

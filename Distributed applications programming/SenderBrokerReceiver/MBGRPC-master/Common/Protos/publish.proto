@@ -1,0 +1,26 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "GrpcAgent";
+
+package GrpcAgent;
+
+service Publisher {
+  rpc PublishMessage (PublishRequest) returns (PublishReply) {}
+  rpc ListenMessage (stream PublishRequest) returns (stream TopicReply) {}
+  //  rpc SayHelloStream (HelloRequest) returns (stream HelloReply) {}
+  //  rpc SayHelloBidiStream (stream HelloRequest) returns (stream HelloReply) {}
+}
+
+message PublishRequest {
+  string topic = 1;
+  string content = 2;
+}
+
+message PublishReply {
+  string isSuccess = 1;
+}
+
+message TopicReply {
+  string content = 1;
+}
+

@@ -1,0 +1,12 @@
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\bin\Debug\net8.0\Common.deps.json
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\bin\Debug\net8.0\Common.dll
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\bin\Debug\net8.0\Common.pdb
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.dll
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\refint\Common.dll
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.pdb
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\ref\Common.dll
+C:\Users\schio\OneDrive\Desktop\UTM\UTM.A4\UTM.A4.PAD\UTM.A4.PAD.Lab1\MessageBroker\MessageBroker\Common\obj\Debug\net8.0\Common.sourcelink.json

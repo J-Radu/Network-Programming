@@ -1,0 +1,6 @@
+@Senderr_HostAddress = http://localhost:5000
+
+GET {{Senderr_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
